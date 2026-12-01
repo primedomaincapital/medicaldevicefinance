@@ -117,3 +117,15 @@ All 15 links were verified via web-search results on November 8, 2026 (search-re
 ## Beacon
 
 Embedded exactly once per HTML page in the template's script-tag form, using the current token on file. Token value is not reproduced in this file or in the final report.
+
+
+---
+
+## Image replacements - December 1, 2026 (photo audit)
+
+The two images below were REPLACED on December 1, 2026 in the Q-approved photo audit. The replacement files keep the SAME filenames, so no HTML reference changed. The November 8, 2026 sources for these two files are no longer on the site and are superseded by the entries below.
+
+- images/buyer-bank-mri-patient.jpg - Homepage buyer card (Banks & Healthcare Lenders). REPLACEMENT (Dec 1, 2026). Surgical instruments still-life on blue drape. Source: https://www.pexels.com/photo/28727572/ - Jonathan Borba, Dec 1, 2026, 1600x2399 (portrait). Pexels License: https://www.pexels.com/license/ - MD5 cef6c6ce392fdf59d51e35997538bf40. Note: still-life fallback (no clean MRI suite exists in free stock). Replaces Pexels 7088824 (MART PRODUCTION), Mar 9, 2021.
+- images/buyer-specialty-mri-room.jpg - Homepage buyer card (Specialty Healthcare Lenders). REPLACEMENT (Dec 1, 2026). Empty pale-blue surgical suite with operating table, surgical lamp and laser tower. Source: https://www.pexels.com/photo/7108115/ - Pavel Danilyuk, Dec 1, 2026, 1600x2396 (portrait). Pexels License: https://www.pexels.com/license/ - MD5 cd0c4c2bcc2f95a63ecaa15adb368f45. Note: laser-tower label is illegible in-frame. Replaces Pexels 7108118 (Pavel Danilyuk), Mar 11, 2021.
+
+Image verification (December 1, 2026, after the two replacements): buyer-bank-mri-patient.jpg MD5 cef6c6ce392fdf59d51e35997538bf40 and buyer-specialty-mri-room.jpg MD5 cd0c4c2bcc2f95a63ecaa15adb368f45, as listed above. All other image entries and hashes in this file are unchanged.
